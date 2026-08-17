@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>YouTube RAG Chatbot</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="app">
+        <header class="header">
+
+            <div>
+                <h1>YouTube RAG</h1>
+
+                <p>
+                    Chat with any YouTube video
+                </p>
+            </div>
+
+            <div class="status">
+                <span class="status-dot"></span>
+                RAG Online
+            </div>
+
+        </header>
+
+        <section class="video-section">
+
+            <div class="section-title">
+                <h2>Video</h2>
+            </div>
+
+            <div class="url-container">
+
+                <input type="text" id="youtube-url" placeholder="Paste YouTube URL...">
+
+                <button id="load-video">
+                    Load Video
+                </button>
+
+            </div>
+
+            <div id="video-container" class="video-container hidden">
+                <iframe id="youtube-player" src="" title="YouTube video" frameborder="0" allowfullscreen></iframe>
+            </div>
+
+        </section>
+
+        <section class="chat-section">
+
+            <div class="section-title">
+
+                <h2>
+                    Ask about the video
+                </h2>
+
+                <span id="chunk-status">
+                    Ready
+                </span>
+
+            </div>
+
+            <div id="chat-messages" class="chat-messages">
+
+                <div class="message bot-message">
+
+                    <div class="avatar">
+                        AI
+                    </div>
+
+                    <div class="message-content">
+
+                        <p>
+                            Hey! 👋
+                        </p>
+
+                        <p>
+                            Paste a YouTube URL above and
+                            ask me anything about the video.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="chat-input-container">
+
+                <input type="text" id="question-input" placeholder="Ask something about the video...">
+
+                <button id="send-button">
+                    Send
+                </button>
+
+            </div>
+
+        </section>
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
